@@ -1,0 +1,14 @@
+{
+  "owner": "Verla-lab",
+  "slug": "imdb-top250-csv-python",
+  "title": "How to Export IMDb Top 250 Movie Rankings to CSV with Python",
+  "mode": "site-tutorial",
+  "status": "draft",
+  "topics": [
+    "imdb",
+    "python",
+    "html-parsing",
+    "json-ld",
+    "csv"
+  ]
+}
